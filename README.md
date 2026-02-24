@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Vineetha! 👋
 
-<!--
-**VineeshaData/vineeshadata** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Aspiring AI Data Analyst | Former Content Specialist
+I am currently pivoting into the AI and Data space, leveraging a background in **Data Analysis (SQL/Python)** and **Digital Marketing** to build intelligent, data-driven solutions.
 
-Here are some ideas to get you started:
+- 📈 **Currently:** Analyzing stock market trends and sentiment using Python.
+- 🛠 **Skills:** SQL (from previous Data Analyst Internship), Python (Pandas, Matplotlib), Generative AI Prompting.
+- 🎓 **Learning:** Google Advanced Data Analytics & Machine Learning.
+- 📧 **Connect with me:** kattavineesha9760@gmail.com
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 Featured Project: Stock AI Sentiment Tracker
+I built a tool that correlates market price movements with news sentiment scores.
+* **Tech used:** Python, yfinance, TextBlob (AI Sentiment).
+* **Impact:** Identifies "hype vs. reality" in personal investment portfolios.
+* [View Repository](https://github.com/vineethadata/stock-ai-sentiment)
+
+---
+
+### 📫 Let's Connect
+- kattavineesha9760@gmail.com
+- [Personal Portfolio Site](Link-to-your-site-if-ready)
